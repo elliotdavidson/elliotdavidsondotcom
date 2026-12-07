@@ -433,6 +433,11 @@ section {
     line-height: 1.6;
 }
 
+.project-content p.project-summary {
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
 .project-tech {
     display: flex;
     flex-wrap: wrap;
@@ -467,10 +472,23 @@ section {
 
 /* Contact Section */
 .contact-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    align-items: start;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-item {
+    justify-content: center;
+}
+
+.contact-item a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-item a:hover {
+    color: var(--primary-dark);
 }
 
 .contact-info h3 {
@@ -524,39 +542,6 @@ section {
     background: var(--primary-color);
     color: var(--white);
     transform: translateY(-3px);
-}
-
-/* Contact Form */
-.contact-form {
-    background: var(--white);
-    padding: 2rem;
-    border-radius: var(--border-radius);
-    box-shadow: var(--shadow);
-}
-
-.form-group {
-    margin-bottom: 1.5rem;
-}
-
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 0.75rem;
-    border: 2px solid var(--border-color);
-    border-radius: var(--border-radius);
-    font-family: inherit;
-    transition: var(--transition);
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: var(--primary-color);
-}
-
-.form-group textarea {
-    resize: vertical;
-    min-height: 120px;
 }
 
 /* Footer */
@@ -619,11 +604,6 @@ section {
 
     .hero-image-placeholder img {
         object-fit: cover;
-    }
-
-    .contact-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
     }
 
     .hero-buttons {
